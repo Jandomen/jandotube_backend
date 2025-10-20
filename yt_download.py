@@ -4,6 +4,8 @@ import os
 import re
 import time
 
+import utils.transport
+import utils.session
 if len(sys.argv) < 4:
     print("Usage: yt_download.py <url> <output_dir> <format>")
     sys.exit(1)
